@@ -1,0 +1,21 @@
+# AACT to Snowflake Ingestion Requirements
+# ==========================================
+
+# Database Connectors
+snowflake-connector-python>=3.12.0
+psycopg2-binary>=2.9.9
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Configuration
+toml>=0.10.2
+
+# Optional: For better performance
+pyarrow>=14.0.0
+
+# Optional: For scheduling and monitoring
+schedule>=1.2.0
+
+

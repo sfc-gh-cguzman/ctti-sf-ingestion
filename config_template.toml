@@ -1,0 +1,28 @@
+# AACT to Snowflake Configuration Template
+# ==========================================
+# Copy this file to config.toml and fill in your credentials
+
+[aact]
+# AACT PostgreSQL Database (Public Read-Only Access)
+# Get current credentials from: https://aact.ctti-clinicaltrials.org/connect
+host = "aact-db.ctti-clinicaltrials.org"
+port = 5432
+database = "aact"
+user = "YOUR_AACT_USERNAME"      # Get from AACT website
+password = "YOUR_AACT_PASSWORD"  # Get from AACT website
+
+[snowflake]
+# Snowflake Connection Details
+account = "your_account.region.cloud"  # e.g., "xy12345.us-east-1"
+user = "your_username"
+password = "your_password"             # e.g. PAT
+role = "your_role"                     # e.g., "ACCOUNTADMIN" or "SYSADMIN"
+warehouse = "COMPUTE_WH"               # Warehouse for data loading
+database = "CLINICAL_TRIALS"           # Target database name (Can already exist)
+schema = "AACT"                        # Target schema name (Can already exist)
+
+# Optional: Use key-pair authentication instead of password
+# private_key_path = "/path/to/rsa_key.p8"
+# private_key_passphrase = "your_passphrase"  # Optional if key has passphrase
+
+
